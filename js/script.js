@@ -1,7 +1,10 @@
 const cartBtn = document.querySelector('.button-cart');
 const cart = document.getElementById('modal-cart');
-console.log('cart: ', cart);
+const modalClose = cart.querySelector('.modal-close');
 
 cartBtn.addEventListener('click', () => {
-  console.log('click');
+  cart.style.display = 'flex';
+});
+modalClose.addEventListener('click', () => {
+  cart.style.display = '';
 });

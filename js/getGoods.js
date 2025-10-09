@@ -25,7 +25,14 @@ const getGoods = () => {
       console.log('category: ', category, 'value: ', value);
       getData();
     });
-  })
+  });
 
+  localStorage.setItem('goods', JSON.stringify([1, 2, 3]));
+
+  localStorage.getItem('goods');
+  const goods = JSON.parse(localStorage.getItem('goods'))
+  console.log('localStorage.goods: ', goods);
+
+  localStorage.removeItem('goods')
 };
 getGoods();

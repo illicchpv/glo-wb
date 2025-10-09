@@ -51,6 +51,7 @@ publish ![alt text](image-12.png)
 https://mytest-4d899-default-rtdb.firebaseio.com/db.json
 
 
+localStorage, sessionStorage
 
 
 

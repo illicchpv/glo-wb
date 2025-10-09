@@ -14,6 +14,9 @@ const getGoods = () => {
       })
       .then(data => {
         console.log('data: ', data);
+
+        // При получении данных от сервера сохранять data в localstorage. Использовать метод JSON.stringify при сохранении данных
+        localStorage.setItem('data', JSON.stringify(data));
       });
   };
 

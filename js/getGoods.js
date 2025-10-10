@@ -8,7 +8,7 @@ const getGoods = () => {
     fetch(dataUrl)
       .then(res => {
         if (!res.ok) {
-          throw new Error(`fetch("${url}") HTTP error! status: ${res.status}`);
+          throw new Error(`fetch("${dataUrl}") HTTP error! status: ${res.status}`);
         }
         return res.json();
       })

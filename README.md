@@ -67,3 +67,6 @@ localStorage, sessionStorage
 "webpack": "^5.58.1",
  "webpack-cli": "^4.9.0", 
 "webpack-dev-server": "^4.11.1
+
+
+### [Урок 3. Вывод данных на страницу](https://glo-academy.org/wb_js_lesson3)

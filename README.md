@@ -1,3 +1,5 @@
+[мой GIT](https://github.com/illicchpv/glo-wb)
+
 ### [Урок 1. Обработка событий 🔗](https://glo-academy.org/wb_js_lesson1)
 
 [Скачайте исходники по ссылке](https://drive.google.com/file/d/1bYOS_CqaAjUaZzL8IEbUmz5fWYhXAbl_/view?usp=sharing)

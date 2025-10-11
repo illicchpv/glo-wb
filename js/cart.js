@@ -70,6 +70,8 @@ const cart = function () {
         }
       ).finally(() => {
         cart.style.display = '';
+        modalForm.nameCustomer.value = '';
+        modalForm.phoneCustomer.value = '';
       });
   };
 

@@ -56,13 +56,6 @@ https://mytest-4d899-default-rtdb.firebaseio.com/db.json
 localStorage, sessionStorage
 
 
-
-
-
-
-
-
-
 Версии пакетов Webpack    
 
 
@@ -85,3 +78,33 @@ localStorage, sessionStorage
 На главной странице index.html есть кнопка View All (![см скрин](https://i.postimg.cc/sgq7FZ9n/1.png))
 Реализовать получение данных и переход на страницу goods.html. 
 Должен быть отрисован полный список продукции
+
+
+
+### [Урок 4. Корзина товаров](https://glo-academy.org/wb_js_lesson4)
+
+- [Fetch](https://learn.javascript.ru/fetch)
+- [Методы перебора массивов](https://learn.javascript.ru/array-iteration)
+
+
+Строка URL для отправки данных корзины  
+  https://jsonplaceholder.typicode.com/posts
+
+  Задание
+
+  Повторить код за уроком
+
+- После отправки формы удалить всю корзину из localStorage
+
+
+
+Результат необходимо отправить телеграм-боту — залить на github или отправить архивом
+
+
+
+Усложнённое задание:
+
+В модальном окне корзины есть поле с общей ценой (class="card-table__total"). 
+- Посчитать стоимость всего товара и результат выводить в это поле 
+- В отправляемые данные добавить имя и телефон из формы
+- Очищать форму после отправки данных

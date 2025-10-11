@@ -58,10 +58,12 @@ const cart = function () {
         })
       })
       .then(res => res.json())
-        .then(data => {
-          console.log('res data: ', data)
-          localStorage.setItem('cart', '[]');
-        })
+      .then(data => {
+        console.log('res data: ', data);
+        localStorage.setItem('cart', '[]');
+        modalForm.nameCustomer.value = '';
+        modalForm.phoneCustomer.value = '';
+      })
       .catch(
         error => {
           const errStr = `POST to [${url}] \r\nerror: ` + error.message;
@@ -70,8 +72,6 @@ const cart = function () {
         }
       ).finally(() => {
         cart.style.display = '';
-        modalForm.nameCustomer.value = '';
-        modalForm.phoneCustomer.value = '';
       });
   };
 

@@ -60,7 +60,7 @@ const cart = function () {
       .then(res => res.json())
         .then(data => {
           console.log('res data: ', data)
-          localStorage.setItem('cart', []);
+          localStorage.setItem('cart', '[]');
         })
       .catch(
         error => {
